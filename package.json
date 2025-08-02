@@ -1,3 +1,25 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:11f118f1bcda36dfb959ab30d62d1b17cc1aa03705241c4509f75acd3e3c3de4
-size 674
+{
+  "name": "claude-sonnet-embeddings",
+  "version": "1.0.0",
+  "description": "Create embedding vectors using Claude Sonnet model",
+  "main": "embedding_example.js",
+  "scripts": {
+    "start": "node embedding_example.js",
+    "test": "node test_embeddings.js",
+    "hotels": "node hotel_embeddings_example.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.18.0",
+    "dotenv": "^16.4.1"
+  },
+  "keywords": [
+    "claude",
+    "sonnet",
+    "embeddings",
+    "anthropic",
+    "ai",
+    "machine-learning"
+  ],
+  "author": "",
+  "license": "MIT"
+}
